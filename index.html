@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>등불 던전: 마지막 불씨</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="loading">등불에 불을 붙이는 중...</div>
+<div id="fade"></div>
+<div id="floortitle"></div>
+<div id="bossintro"></div>
+<div id="tutorial"></div>
+<div id="ui"></div>
+<div id="touch">
+  <div id="touch-left"></div>
+  <div id="stick"><div id="knob"></div></div>
+  <div class="tbtns">
+    <button data-act="attack" class="tb big">공격</button>
+    <button data-act="jump" class="tb big">점프</button>
+    <button data-act="dash" class="tb">대시</button>
+    <button data-act="skill" class="tb">스킬</button>
+    <button data-act="interact" class="tb">F</button>
+    <button data-act="swap" class="tb">교체</button>
+    <button data-act="potion" class="tb">물약</button>
+    <button data-act="pause" class="tb sm">Ⅱ</button>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
